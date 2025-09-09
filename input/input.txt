@@ -1,0 +1,12 @@
+a entero = 18
+b cadena = "Hola"
+c decimal = 3.$
+
+imprimir >> a + 2 * 4
+imprimir > a / 2
+imprimir >> cadena
+imprimir >> 100 - b
+
+saludo cadena = b + " Mundo"
+
+imprimir >> "hola"
